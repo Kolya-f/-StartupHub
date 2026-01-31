@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /profile/
+
+Sitemap: {{ url('/sitemap.xml') }}
+
+# Crawl-delay: 10
+# Allow: /sitemap.xml
+# Allow: /sitemap/
